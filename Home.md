@@ -1,4 +1,4 @@
-namespace Almostengr.CodingChallenge.Hangman
+namespace Hang_Man_Game
 {
     class Program
     {
