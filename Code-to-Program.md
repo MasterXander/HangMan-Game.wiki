@@ -42,8 +42,7 @@ namespace Hang_Man_Game
                         randword[8] = "bottle";
                         randword[9] = "bananasplit";
                     };
-
-                    // todo list Nr. 1
+                   
                     // randomly choose a word from the randword and assign it to a variable called choWord
 
                     Random random = new Random();
